@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import { JsonLd } from "@/components/seo/json-ld";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -21,54 +22,45 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL("https://januscore.pro"),
   title: {
-    default: "JanusCore Technologies | AI Engineering, Automatización & Software B2B",
-    template: "%s | JanusCore Technologies",
+    default: "Janus Core | Desarrollo Web, SEO/GEO, Automatizaciones con IA y Analítica en Ecuador",
+    template: "%s | Janus Core",
   },
   description:
-    "Estudio de ingeniería de inteligencia artificial, automatización de operaciones críticas y catálogo de software B2B listo para producción (JanusCore Pro, DentiApp Online, Kattxo SRI, Tenddy Shop).",
+    "Diseñamos páginas web y tiendas online AI Ready, posicionamiento SEO y GEO (Google Maps, Gemini y ChatGPT), automatizaciones con IA y analítica de datos para negocios en Quito y todo Ecuador.",
   keywords: [
-    "JanusCore",
+    "Janus Core",
+    "Desarrollo Web Ecuador",
+    "SEO Ecuador",
+    "GEO Ecuador",
+    "Posicionamiento Google Maps Quito",
+    "ChatGPT Gemini posicionamiento",
+    "Automatizaciones con IA",
+    "Analítica de datos",
     "JanusCore Pro",
-    "Ingeniería de Inteligencia Artificial",
-    "AI Engineering",
-    "Automatización de procesos empresariales",
     "Agentes de IA",
     "Model Context Protocol",
-    "MCP",
-    "Verificación financiera de transferencias",
-    "Auditoría antifraude de comprobantes",
-    "Validación de transferencias bancarias",
-    "DentiApp Online",
-    "Software odontológico Formulario 033 MSP",
-    "Kattxo",
-    "Descarga masiva comprobantes SRI XML",
-    "Automatización contable Ecuador",
-    "Tenddy Shop",
-    "E-commerce B2B cotizaciones",
-    "Verificación antifraude de comprobantes",
-    "Supabase Row Level Security",
   ],
-  authors: [{ name: "JanusCore Technologies", url: "https://januscore.pro" }],
-  creator: "JanusCore Technologies",
-  publisher: "JanusCore Technologies",
-  applicationName: "JanusCore Technologies",
+  authors: [{ name: "Janus Core", url: "https://januscore.pro" }],
+  creator: "Janus Core",
+  publisher: "Janus Core",
+  applicationName: "Janus Core",
   alternates: {
-    canonical: "https://januscore.pro",
+    canonical: "/",
   },
   openGraph: {
     type: "website",
     locale: "es_EC",
     url: "https://januscore.pro",
-    title: "JanusCore Technologies | AI Engineering, Automatización & Software B2B",
+    title: "Janus Core | Desarrollo Web, SEO/GEO, Automatizaciones con IA y Analítica en Ecuador",
     description:
-      "Estudio de ingeniería de IA, automatización de operaciones críticas y suite de productos de software B2B listos para producción y licenciamiento.",
-    siteName: "JanusCore Technologies",
+      "Diseñamos páginas web y tiendas online AI Ready, posicionamiento SEO y GEO (Google Maps, Gemini y ChatGPT), automatizaciones con IA y analítica de datos para negocios en Quito y todo Ecuador.",
+    siteName: "Janus Core",
   },
   twitter: {
     card: "summary_large_image",
-    title: "JanusCore Technologies | AI Engineering & Software B2B",
+    title: "Janus Core | Desarrollo Web, SEO/GEO & IA en Ecuador",
     description:
-      "Ingeniería de Inteligencia Artificial aplicada y software B2B para operaciones críticas.",
+      "Desarrollo Web AI Ready, SEO/GEO, automatizaciones con IA y analítica para negocios en Ecuador.",
   },
   robots: {
     index: true,
@@ -89,7 +81,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       lang="es"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        <JsonLd />
+        {children}
+      </body>
     </html>
   );
 }

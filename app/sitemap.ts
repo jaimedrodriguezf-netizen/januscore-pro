@@ -2,7 +2,7 @@ import type { MetadataRoute } from 'next';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://januscore.pro';
-  const currentDate = new Date().toISOString();
+  const currentDate = new Date();
 
   return [
     {

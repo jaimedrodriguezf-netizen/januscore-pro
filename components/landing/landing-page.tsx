@@ -98,26 +98,28 @@ export function LandingPage() {
           </div>
 
           <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.15]">
-            Ingeniería de Inteligencia Artificial & Automatización de Operaciones Críticas
+            Desarrollo Web AI Ready, SEO/GEO, Automatizaciones con IA y Analítica de Datos para negocios en Ecuador
           </h1>
 
           <p className="mx-auto max-w-2xl text-sm sm:text-base text-slate-300 leading-relaxed font-normal">
-            Comercializamos software empresarial listo para producción y desarrollamos pipelines de automatización con IA a medida. Eliminamos el papel, blindamos la tesorería contra fraudes y conectamos tus sistemas con visión artificial y agentes autónomos.
+            Diseñamos plataformas web modernas optimizadas para motores de búsqueda y modelos generativos (ChatGPT, Gemini), conectando flujos desatendidos con IA y analítica en tiempo real para empresas en Quito y todo el país.
           </p>
 
           {/* Action Buttons */}
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
             <a
-              href="#productos"
+              href="https://api.whatsapp.com/send?phone=593983144424&text=Hola%20Janus%20Core!%20Me%20interesa%20solicitar%20una%20auditor%C3%ADa%20y%20cotizaci%C3%B3n%20para%20mi%20negocio."
+              target="_blank"
+              rel="noopener noreferrer"
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-2xl bg-indigo-600 px-7 py-3.5 text-sm font-bold text-white shadow-xl shadow-indigo-600/30 hover:bg-indigo-500 hover:scale-[1.02] transition active:scale-95"
             >
-              <span>🚀 Explorar Productos B2B en Venta</span>
+              <span>💬 Contactar por WhatsApp (+593 98 314 4424)</span>
             </a>
             <button
               onClick={() => openLeadModal('custom')}
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-2xl border border-indigo-500/30 bg-slate-900/90 px-6 py-3.5 text-sm font-semibold text-indigo-300 hover:bg-slate-800 hover:text-white transition"
             >
-              <span>💬 Agendar Diagnóstico de Automatización</span>
+              <span>📋 Solicitar Auditoría Gratuita</span>
             </button>
           </div>
 
