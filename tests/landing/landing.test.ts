@@ -80,16 +80,31 @@ describe('Process Automation & AI Engineering Hub', () => {
 
   it('validates SEO sitemap configuration for Google indexing', () => {
     const items = sitemap();
-    expect(items.length).toBeGreaterThanOrEqual(2);
+    expect(items.length).toBe(5);
 
     const home = items.find((i) => i.url === 'https://januscore.pro');
     expect(home).toBeDefined();
     expect(home?.priority).toBe(1.0);
     expect(home?.changeFrequency).toBe('weekly');
 
+    const web = items.find((i) => i.url === 'https://januscore.pro/desarrollo-web-ecuador');
+    expect(web).toBeDefined();
+    expect(web?.priority).toBe(0.9);
+
+    const seo = items.find((i) => i.url === 'https://januscore.pro/seo-geo-ecuador');
+    expect(seo).toBeDefined();
+    expect(seo?.priority).toBe(0.9);
+
+    const auto = items.find((i) => i.url === 'https://januscore.pro/automatizacion-ia-ecuador');
+    expect(auto).toBeDefined();
+    expect(auto?.priority).toBe(0.9);
+
+    const analitica = items.find((i) => i.url === 'https://januscore.pro/analitica-datos-negocios');
+    expect(analitica).toBeDefined();
+    expect(analitica?.priority).toBe(0.9);
+
     const signin = items.find((i) => i.url === 'https://januscore.pro/signin');
-    expect(signin).toBeDefined();
-    expect(signin?.priority).toBe(0.5);
+    expect(signin).toBeUndefined();
   });
 
   it('validates Web App Manifest for mobile discovery and PWA', () => {

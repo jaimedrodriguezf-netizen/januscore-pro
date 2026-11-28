@@ -9,11 +9,13 @@ export function StructuredData() {
       {
         '@type': 'Organization',
         '@id': 'https://januscore.pro/#organization',
-        name: 'JanusCore Technologies',
+        name: 'Janus Core',
         url: 'https://januscore.pro',
         description:
-          'Estudio de ingeniería de inteligencia artificial, automatización de procesos empresariales y plataforma de software B2B de misión crítica.',
+          'Estudio de ingeniería de inteligencia artificial, desarrollo web AI Ready, automatización de procesos empresariales y plataforma de software B2B de misión crítica.',
         knowsAbout: [
+          'Desarrollo Web Next.js',
+          'SEO y GEO para Inteligencia Artificial',
           'Enterprise ERP Synchronization',
           'Contífico ERP Integration',
           'Inter-branch Logistics Automation',
@@ -26,7 +28,7 @@ export function StructuredData() {
             '@type': 'ContactPoint',
             telephone: '+593-983-144-424',
             contactType: 'sales',
-            areaServed: ['EC', 'LATAM', 'Worldwide'],
+            areaServed: ['Quito', 'Guayaquil', 'Cuenca', 'Ecuador', 'LATAM', 'Worldwide'],
             availableLanguage: ['Spanish', 'English'],
           },
         ],
@@ -35,7 +37,7 @@ export function StructuredData() {
         '@type': 'WebSite',
         '@id': 'https://januscore.pro/#website',
         url: 'https://januscore.pro',
-        name: 'JanusCore Technologies',
+        name: 'Janus Core',
         publisher: {
           '@id': 'https://januscore.pro/#organization',
         },

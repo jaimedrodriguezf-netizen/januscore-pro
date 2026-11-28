@@ -1,8 +1,18 @@
+import type { Metadata } from 'next';
 import { redirect } from 'next/navigation';
 import { createSupabaseServerClient } from '@/lib/supabase/server';
 import { LoginForm } from '@/components/auth/login-form';
 
 export const dynamic = 'force-dynamic';
+
+export const metadata: Metadata = {
+  title: 'Acceso al Sistema | Janus Core',
+  description: 'Portal de autenticación y acceso a la plataforma Janus Core.',
+  robots: {
+    index: false,
+    follow: false,
+  },
+};
 
 export default async function SignInPage({
   searchParams,

@@ -56,6 +56,8 @@ export function LandingPage() {
             <a href="#productos" className="hover:text-indigo-400 transition">Productos B2B</a>
             <a href="#casos-de-exito" className="hover:text-indigo-400 transition">Casos de Éxito</a>
             <a href="#servicios-ia" className="hover:text-indigo-400 transition">Servicios IA</a>
+            <Link href="/desarrollo-web-ecuador" className="hover:text-indigo-400 transition">Desarrollo Web</Link>
+            <Link href="/seo-geo-ecuador" className="hover:text-indigo-400 transition">SEO / GEO</Link>
             <a href="#soluciones" className="hover:text-indigo-400 transition">Soluciones</a>
             <a href="#seguridad" className="hover:text-indigo-400 transition">Seguridad</a>
             <a href="#faq" className="hover:text-indigo-400 transition">FAQ</a>
@@ -343,6 +345,87 @@ export function LandingPage() {
               </div>
             ))}
           </div>
+
+          {/* Enlaces destacados a páginas dedicadas de servicios SEO/GEO */}
+          <div className="pt-8 border-t border-slate-800/80 space-y-6">
+            <div className="text-center max-w-2xl mx-auto space-y-2">
+              <span className="text-xs font-bold uppercase tracking-wider text-emerald-400">
+                Páginas Especializadas por Servicio en Ecuador
+              </span>
+              <h3 className="text-xl sm:text-2xl font-black text-white">
+                Soluciones de Alto Impacto para Negocios y Empresas
+              </h3>
+              <p className="text-xs sm:text-sm text-slate-400">
+                Conoce el alcance detallado, la arquitectura técnica, las referencias de inversión y tiempos de entrega para cada área:
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              <Link
+                href="/desarrollo-web-ecuador"
+                className="rounded-2xl border border-slate-800 bg-slate-900/40 p-5 space-y-2 hover:border-indigo-500/50 hover:bg-slate-900 transition group block"
+              >
+                <div className="text-2xl">🌐</div>
+                <h4 className="text-sm font-bold text-white group-hover:text-indigo-300 transition">
+                  Desarrollo Web AI Ready
+                </h4>
+                <p className="text-[11px] text-slate-400 leading-relaxed">
+                  Páginas ultra rápidas en Next.js, JSON-LD estructurado y embudos directos a WhatsApp en Ecuador.
+                </p>
+                <span className="text-xs font-semibold text-indigo-400 group-hover:underline inline-block pt-1">
+                  Ver detalles y precios →
+                </span>
+              </Link>
+
+              <Link
+                href="/seo-geo-ecuador"
+                className="rounded-2xl border border-slate-800 bg-slate-900/40 p-5 space-y-2 hover:border-indigo-500/50 hover:bg-slate-900 transition group block"
+              >
+                <div className="text-2xl">📍</div>
+                <h4 className="text-sm font-bold text-white group-hover:text-indigo-300 transition">
+                  Posicionamiento SEO & GEO
+                </h4>
+                <p className="text-[11px] text-slate-400 leading-relaxed">
+                  Google Maps y optimización semántica para ser recomendado por ChatGPT, Gemini y Perplexity.
+                </p>
+                <span className="text-xs font-semibold text-indigo-400 group-hover:underline inline-block pt-1">
+                  Ver detalles y precios →
+                </span>
+              </Link>
+
+              <Link
+                href="/automatizacion-ia-ecuador"
+                className="rounded-2xl border border-slate-800 bg-slate-900/40 p-5 space-y-2 hover:border-indigo-500/50 hover:bg-slate-900 transition group block"
+              >
+                <div className="text-2xl">🤖</div>
+                <h4 className="text-sm font-bold text-white group-hover:text-indigo-300 transition">
+                  Automatizaciones con IA
+                </h4>
+                <p className="text-[11px] text-slate-400 leading-relaxed">
+                  Asistentes conectados a WhatsApp, inventario, ERPs locales y portales tributarios del SRI.
+                </p>
+                <span className="text-xs font-semibold text-indigo-400 group-hover:underline inline-block pt-1">
+                  Ver detalles y precios →
+                </span>
+              </Link>
+
+              <Link
+                href="/analitica-datos-negocios"
+                className="rounded-2xl border border-slate-800 bg-slate-900/40 p-5 space-y-2 hover:border-indigo-500/50 hover:bg-slate-900 transition group block"
+              >
+                <div className="text-2xl">📊</div>
+                <h4 className="text-sm font-bold text-white group-hover:text-indigo-300 transition">
+                  Analítica & Tableros
+                </h4>
+                <p className="text-[11px] text-slate-400 leading-relaxed">
+                  Rastreo de tráfico de IA en GA4, embudos comerciales y tableros ejecutivos en tiempo real.
+                </p>
+                <span className="text-xs font-semibold text-indigo-400 group-hover:underline inline-block pt-1">
+                  Ver detalles y precios →
+                </span>
+              </Link>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -509,6 +592,10 @@ export function LandingPage() {
             </div>
 
             <div className="flex flex-wrap items-center gap-4 text-xs font-medium text-slate-400">
+              <Link href="/desarrollo-web-ecuador" className="hover:text-white transition">Desarrollo Web</Link>
+              <Link href="/seo-geo-ecuador" className="hover:text-white transition">SEO & GEO</Link>
+              <Link href="/automatizacion-ia-ecuador" className="hover:text-white transition">Automatizaciones IA</Link>
+              <Link href="/analitica-datos-negocios" className="hover:text-white transition">Analítica</Link>
               <a href="#productos" className="hover:text-white transition">Productos B2B</a>
               <a href="#servicios-ia" className="hover:text-white transition">Servicios IA</a>
               <a href="#soluciones" className="hover:text-white transition">Soluciones</a>
