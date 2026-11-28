@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { ServicePageLayout } from '@/components/services/service-page-layout';
 
 export const metadata: Metadata = {
-  title: 'Posicionamiento SEO Local y GEO (IA) en Ecuador | Janus Core',
+  title: 'Posicionamiento SEO Local y GEO (IA) en Ecuador',
   description:
     'Posicionamiento SEO Local y GEO en Ecuador. Domina Google Maps y sé la primera recomendación citada por ChatGPT, Gemini y Perplexity en Quito y Ecuador.',
   alternates: {

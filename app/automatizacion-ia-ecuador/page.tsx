@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { ServicePageLayout } from '@/components/services/service-page-layout';
 
 export const metadata: Metadata = {
-  title: 'Automatizaciones con IA y Asistentes Conectados en Ecuador | Janus Core',
+  title: 'Automatizaciones con IA y Asistentes Conectados en Ecuador',
   description:
     'Automatizaciones con IA y asistentes conectados en Ecuador. Ahorra cientos de horas operativas integrando WhatsApp, ERPs, SRI y bases de datos transaccionales.',
   alternates: {

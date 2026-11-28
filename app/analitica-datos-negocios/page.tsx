@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { ServicePageLayout } from '@/components/services/service-page-layout';
 
 export const metadata: Metadata = {
-  title: 'Analítica de Datos y Tableros Ejecutivos en Ecuador | Janus Core',
+  title: 'Analítica de Datos y Tableros Ejecutivos en Ecuador',
   description:
     'Analítica de datos y tableros ejecutivos en Ecuador. Mide visitas desde ChatGPT y Gemini en GA4, embudos comerciales y KPIs en tiempo real para tomar decisiones.',
   alternates: {
