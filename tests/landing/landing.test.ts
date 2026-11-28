@@ -71,7 +71,6 @@ describe('Process Automation & AI Engineering Hub', () => {
     expect(allowed).toContain('/signin');
 
     // Must disallow private operator/tenant routes
-    const disallowed = Array.isArray(rules?.allow) ? rules?.allow : [rules?.disallow];
     const flatDisallowed = Array.isArray(rules?.disallow) ? rules?.disallow : [rules?.disallow];
     expect(flatDisallowed).toContain('/api/*');
     expect(flatDisallowed).toContain('/receipts/*');

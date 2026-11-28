@@ -1,5 +1,4 @@
 import React from 'react';
-import Image from 'next/image';
 import { FEATURED_CASE_STUDIES, TRUSTED_INDUSTRIES } from '@/lib/catalog/clients';
 
 export function CaseStudiesSection() {

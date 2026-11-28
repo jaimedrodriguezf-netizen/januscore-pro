@@ -13,6 +13,8 @@ const eslintConfig = defineConfig([
     "build/**",
     "next-env.d.ts",
     "server.js",
+    "app.js",
+    "index.js",
     "supabase/**",
   ]),
   {

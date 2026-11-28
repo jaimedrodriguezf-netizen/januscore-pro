@@ -15,13 +15,15 @@ export function LeadModal({ isOpen, onClose, initialInterest }: LeadModalProps) 
   const [email, setEmail] = useState('');
   const [phone, setPhone] = useState('');
   const [interest, setInterest] = useState(initialInterest || 'januscore-verify');
+  const [prevInitialInterest, setPrevInitialInterest] = useState(initialInterest);
   const [message, setMessage] = useState('');
 
-  useEffect(() => {
+  if (initialInterest !== prevInitialInterest) {
+    setPrevInitialInterest(initialInterest);
     if (initialInterest) {
       setInterest(initialInterest);
     }
-  }, [initialInterest]);
+  }
 
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
